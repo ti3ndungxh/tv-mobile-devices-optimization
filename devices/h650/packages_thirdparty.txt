@@ -1,0 +1,15 @@
+package:com.alphainventor.filemanager
+package:com.esaba.downloader
+package:com.linor.vn.getout
+package:com.lonelycatgames.Xplore
+package:com.mephim.tv
+package:com.phlox.tvwebbrowser
+package:com.vxm.store
+package:io.gh.reisxd.tizentube.cobalt
+package:org.liskovsoft.androidtv.rukeyboard
+package:org.localsend.localsend_app
+package:vn.t550.getout.vtv1
+package:vn.t550.getout.vtv3
+package:vn.tivikit
+package:vn.tivikit.launcher
+package:vn.tivikit.mapvoice

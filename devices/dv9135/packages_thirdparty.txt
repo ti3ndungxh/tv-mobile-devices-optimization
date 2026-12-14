@@ -1,0 +1,10 @@
+﻿package:com.sports.tv
+package:com.lonelycatgames.Xplore
+package:com.kt.apps.media.xemtv.beta
+package:com.android.chrome
+package:org.monplayer.mpapp
+package:com.UCMobile.intl
+package:com.google.android.youtube.tv
+package:com.esaba.downloader
+package:com.oxootv.spagreen
+package:vn.vtv.vtvgotv

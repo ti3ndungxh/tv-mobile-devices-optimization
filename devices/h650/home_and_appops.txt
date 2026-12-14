@@ -1,0 +1,22 @@
+=== RESOLVE HOME ===
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+vn.tivikit.launcher/.Home
+
+=== APPOPS com.fptplay.launcher REQUEST_INSTALL_PACKAGES ===
+REQUEST_INSTALL_PACKAGES: ignore
+
+=== FREE -M ===
+total        used        free      shared     buffers
+Mem:             1819        1696         122           4          12
+-/+ buffers/cache:           1684         134
+Swap:            1364          45        1318
+
+=== /PROC/MEMINFO (HEAD 5) ===
+MemTotal:        1862796 kB
+MemFree:          124904 kB
+MemAvailable:     667164 kB
+Buffers:           12712 kB
+Cached:           622864 kB
+
+=== ENABLED ACCESSIBILITY SERVICES ===
+vn.tivikit.mapvoice/.MapVoiceDichVu:vn.tivikit.launcher/.NguonDichVu

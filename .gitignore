@@ -1,0 +1,23 @@
+# Binary / build artifacts
+*.apk
+*.idsig
+*.zip
+*.tar.gz
+
+# Screenshots / media
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Credentials / keys
+*.keystore
+*.jks
+*.key
+*.pem
+*id_rsa*
+*adbkey*
+
+# OS / editor
+.DS_Store
+Thumbs.db

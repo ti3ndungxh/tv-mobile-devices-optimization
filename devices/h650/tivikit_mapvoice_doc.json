@@ -1,0 +1,56 @@
+{
+  "phienBan": "1.3.1",
+  "dichVuChay": true,
+  "adb": "da-noi",
+  "phimCach": 370,
+  "troLy": true,
+  "appYouTube": "io.gh.reisxd.tizentube.cobalt",
+  "cauHinh": {
+    "bat": true,
+    "appYouTube": "io.gh.reisxd.tizentube.cobalt",
+    "cachMo": "theo-cau",
+    "nhacVideo": true,
+    "kenh": true,
+    "appKenh": "vtvgo",
+    "cauRieng": [
+      {
+        "chu": "4k",
+        "dich": "com.oxootv.spagreen"
+      }
+    ],
+    "doiNguon": true
+  },
+  "soKenh": 125,
+  "thuTuRieng": [],
+  "nhatKy": [
+    {
+      "luc": 1793499339557,
+      "cau": "Mở VTV1",
+      "viec": "kenh|vtvgo|VTV1",
+      "app": "vn.vtv.vtvgotv"
+    },
+    {
+      "luc": 1793499350605,
+      "cau": "4K",
+      "viec": "mo-app|com.oxootv.spagreen",
+      "app": "com.oxootv.spagreen"
+    },
+    {
+      "luc": 1793624051395,
+      "cau": "Mở VTV3",
+      "viec": "kenh|vtvgo|VTV3",
+      "app": "vn.vtv.vtvgotv"
+    },
+    {
+      "luc": 1794054788759,
+      "cau": "VTV1",
+      "viec": "kenh|vtvgo|VTV1",
+      "app": "vn.vtv.vtvgotv"
+    },
+    {
+      "luc": 1796966937893,
+      "cau": "Tìm kiếm chương trình hài hước",
+      "viec": "bo-qua|"
+    }
+  ]
+}

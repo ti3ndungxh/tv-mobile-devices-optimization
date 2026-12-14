@@ -1,0 +1,62 @@
+{
+  "ban": "1.5.1",
+  "ma": 9,
+  "homeBat": true,
+  "cauHinh": {
+    "dock": [
+      "io.gh.reisxd.tizentube.cobalt",
+      "vn.t550.getout.vtv1",
+      "vn.t550.getout.vtv3",
+      "com.mephim.tv"
+    ],
+    "gan_day": [
+      "vn.t550.getout.vtv3",
+      "vn.t550.getout.vtv1",
+      "io.gh.reisxd.tizentube.cobalt",
+      "com.linor.vn.getout",
+      "vn.tivikit",
+      "com.bda.shoppingtv",
+      "com.google.android.youtube.tv",
+      "com.oxootv.spagreen",
+      "vn.tivikit.kenh2",
+      "vn.tivikit.kenh",
+      "com.esaba.downloader",
+      "com.hisense.screenzoom"
+    ],
+    "ten_app": {
+      "vn.tivikit.kenh": "VTV1",
+      "vn.tivikit.kenh2": "VTV3",
+      "vn.t550.getout.vtv1": "VTV1",
+      "vn.t550.getout.vtv3": "VTV3"
+    },
+    "ngon_ngu": "vi",
+    "noi": {
+      "ten": "Hà Nội",
+      "lat": 21.0285,
+      "lon": 105.8542
+    },
+    "cau": {
+      "bat": false
+    },
+    "toc_do": false
+  },
+  "nen": 696986,
+  "anhApp": {
+    "vn.tivikit.kenh2": 8438,
+    "vn.tivikit.kenh": 8166
+  },
+  "dangPhat": null,
+  "cau": {
+    "bat": false,
+    "ten": "",
+    "rieng": false,
+    "so": 423,
+    "co": 0
+  },
+  "hienThi": {
+    "thongSo": true,
+    "tocDo": false
+  },
+  "coTieng": false,
+  "ngheNen": []
+}
